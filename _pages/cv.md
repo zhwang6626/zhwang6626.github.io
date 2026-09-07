@@ -18,9 +18,11 @@ Education
 
 Work experience
 ======
-* Summer 2026: Visiting Scholar (expected)
-  * University of Waterloo
-  * Supervisor: Prof. Guo-xing MIAO
+* Fall 2026 - Summer 2027: President of Nankai PT Club
+  * Nankai University
+* Summer 2026: Internship
+  * Beijing Academy of Quantum Information Sciences (BAQIS)
+  * Supervisor: Prof. Li You
 * Fall 2025 - Summer 2026: Vice President of Nankai PT Club
   * Nankai University
   * Duties includes: Training lectures, Mid-term Reviews of NKPT, Nankai Physcics Tournament (NKPT), Tianjin Undergraduate Physics Tournament (TJ-UPT)
@@ -39,8 +41,7 @@ Research Interested
 ======
 * Many-body Quantum Physics
 * Strong Correlated System
-* Optical Lattices
-* Quantum Simulation
+* Quantum state manipulation of neutral atoms
 
 Awards
 ===
