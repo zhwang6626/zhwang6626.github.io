@@ -20,6 +20,11 @@ Work experience
 ======
 * Fall 2026 - Summer 2027: President of Nankai PT Club
   * Nankai University
+* Fall 2026: Teaching Assistant
+  * Nankai University
+  * Linear Algebra
+  * Duties includes: Homework grading, problem-solving (tutorial) session
+  * Supervisor: Prof. Tong LI
 * Summer 2026: Internship
   * Beijing Academy of Quantum Information Sciences (BAQIS)
   * Supervisor: Prof. Li You
@@ -45,6 +50,8 @@ Research Interested
 
 Awards
 ===
+* **National Scholarship** (year 2026)
+* **Outstanding Volunteer** in Nankai University (year 2026)
 * **First Price**, China Undergraduate Physics Tournament (year 2025)
 * **Best Opponent**, China Undergraduate Physics Tournament (year 2025)
 * **Grand Price** (Rank 1), Nankai Undergraduate Physics Tournament (year 2025)
@@ -75,13 +82,15 @@ Teaching
 Research Experience
 ===
 - Experience in China Undergraduate Physics Tournament (CUPT)
-  CUPT is a competition similar to the International Young Physicist Tournament (IYPT). My work involved addressing three open physics problems: Rayleigh-Bénard Convection, Climbing Magnets, and Paper Boomerang. For each, I conducted independent theoretical analysis and proceeded to design and implement the experimental investigations.
+  CUPT is a competition similar to the International Young Physicist Tournament (IYPT). My work involved addressing three open physics problems: Rayleigh-Bénard Convection, Climbing Magnets, and Paper Boomerang. For each, I conducted independent theoretical analysis and proceeded to design and implement the experimental investigations. Especially, the investigation over Rayleigh-Bénard Convection is going to be published in *Physics of Fluids*.
 
 - Research internship in Prof. Wang Yang’s group
-  Currently, I am working under the supervision of Prof. Wang YANG at Nankai University, where my research focuses on 1D quantum spin chain
+  Since 2025, I am working under the supervision of Prof. Wang YANG at Nankai University, where my research focuses on 1D quantum spin chain
 models in cobalt-based compounds. Specifically, I have been studying models that are exactly solvable via the Jordan–Wigner transformation, and
 I also employ numerical methods such as DMRG to further investigate these systems.
 
+- Research internship in Beijing Academy of Quantum Information Sciences (BAQIS)
+  In the summer in 2026, I cooperated with Prof. Li YOU (Tsinghua University/BAQIS) and Dr. Mingcheng LIANG (BAQIS), and worked in Quantum Measurement and Manipulation Group for Coherent Atomic Systems. Specifically, we manipulated the quantum states of Yb-171 with Raman pulses and other dissipative beam pulses, and proposed a scheme to extract quantum coherence information from quantum states decohered by dissipation.
 <a id="pt-rqc-model"></a>
 
 Service and leadership 
