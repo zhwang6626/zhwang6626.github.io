@@ -1,7 +1,7 @@
 ---
 title: "Temperature-dependent Rayleigh–Bénard–Marangoni convection in a thin liquid layer with an upper free surfaces"
 collection: publications
-category: paper
+category: Journal Articles
 permalink: /publication/2026-12-11-RBM convection
 excerpt: 'This paper is based on the work conducted for IYPT/CUPT2025. https://doi.org/10.1063/5.0359273'
 date: 2026-05-04
